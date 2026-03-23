@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebGPU Audio Generator (T2S)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="app">
+      <h1>Audio GPU</h1>
+      <p id="gpu-info">Detectando Hardware...</p>
+      
+      <div class="input-group">
+        <label for="text-input">Ingresar Texto</label>
+        <textarea id="text-input" rows="4" placeholder="Escribe algo aquí para que la GPU genere sonido...">¡Hola! Soy la GPU generando audio en tiempo real.</textarea>
+      </div>
+
+      <div class="controls">
+        <button id="generate-play-btn">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+          Generar y Reproducir
+        </button>
+      </div>
+
+      <div id="status" class="status-indicator"></div>
+
+      <div class="visualizer-container" id="visualizer">
+        <!-- Bars will be added dynamically -->
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

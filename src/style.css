@@ -1,0 +1,40 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0; display: flex; align-items: center; justify-content: center;
+  height: 100vh; background: #0f1115; color: #eee;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+#app {
+  width: 90%; max-width: 500px; padding: 30px; 
+  background: #1a1d24; border-radius: 16px; text-align: center;
+  border: 1px solid #2a2d36;
+}
+h1 { margin: 0 0 5px; color: #646cff; font-weight: 600; }
+#gpu-info, label { color: #888; font-size: 0.85rem; }
+.input-group { margin: 25px 0 20px; text-align: left; }
+textarea {
+  width: 100%; padding: 12px; border-radius: 8px;
+  background: #0b0c0f; color: #fff; border: 1px solid #333;
+  resize: vertical; font-family: inherit; margin-top: 8px;
+  transition: border-color 0.2s;
+}
+textarea:focus { border-color: #646cff; outline: none; }
+button {
+  background: #646cff; color: #fff; border: none; padding: 12px 24px;
+  border-radius: 8px; font-weight: 600; cursor: pointer;
+  display: inline-flex; align-items: center; gap: 8px; 
+  transition: opacity 0.2s;
+}
+button:hover { opacity: 0.85; }
+button:disabled { opacity: 0.4; cursor: not-allowed; }
+#status { margin-top: 25px; color: #42d392; font-size: 0.9rem; min-height: 20px; }
+#visualizer {
+  display: flex; justify-content: center; align-items: center;
+  gap: 3px; margin-top: 20px; height: 60px;
+}
+.bar {
+  width: 4px; background: #646cff; border-radius: 2px;
+  transition: height 0.1s ease-out;
+}
